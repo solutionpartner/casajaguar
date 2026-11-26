@@ -159,6 +159,108 @@ body.menu-open{overflow:hidden}
  .rooms__h .ln>i{transform:translateY(0)} .rooms__p,.rooms__copy .ghost{opacity:1;transform:none}
  *,*::before,*::after{animation-duration:1ms!important;transition-duration:1ms!important}
 }
+/* ---------- hospitality sections (gastronomía, spa, experiencias, ubicación, celebraciones, galería) ---------- */
+.sect{padding:calc(118*var(--u)) var(--gx)}
+.sect--dark{background:var(--bg);color:#fff}
+.sect--light{background:var(--paper);color:var(--ink)}
+.sect__inner{max-width:calc(1200*var(--u));margin:0 auto;position:relative}
+.sect__h{margin:0 0 calc(22*var(--u));font:italic 400 calc(46*var(--u))/1.16 var(--font-display);letter-spacing:-.01em;text-wrap:balance}
+.sect__h em{font-style:italic}
+.sect--dark .sect__h{color:#fff}
+.sect--light .sect__h{color:var(--ink)}
+.sect__p{margin:0;max-width:calc(540*var(--u));font:400 calc(15*var(--u))/1.8 var(--font-ui)}
+.sect--dark .sect__p{color:var(--white-62)}
+.sect--light .sect__p{color:rgba(22,17,15,.66)}
+.rv{opacity:0;transform:translateY(calc(20*var(--u)));transition:opacity .7s var(--quint),transform .7s var(--quint)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+/* gastronomía */
+.gastronomia{position:relative;background:var(--bg);color:#fff;overflow:hidden}
+.gastronomia::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(90% 80% at 82% 16%,rgba(201,162,39,.10),rgba(18,6,10,0) 62%)}
+.gastro__inner{display:grid;grid-template-columns:1.05fr .95fr;gap:calc(52*var(--u));align-items:center}
+.menu-hints{list-style:none;margin:calc(26*var(--u)) 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:calc(15*var(--u));font-family:var(--font-display);font-style:italic;font-size:calc(21*var(--u));color:var(--gold)}
+.menu-hints .h-dot{font-style:normal;color:rgba(201,162,39,.38)}
+.tasting{margin-top:calc(20*var(--u));padding:calc(14*var(--u)) 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:calc(6*var(--u));max-width:calc(360*var(--u))}
+.tasting__k{font:500 calc(9.5*var(--u))/1 var(--font-ui);letter-spacing:.24em;text-transform:uppercase;color:var(--white-38)}
+.tasting__v{font:400 calc(14.5*var(--u))/1 var(--font-ui);color:var(--white-90)}
+.gastro__copy .ghost,.gastro__copy .l-cta{margin-top:calc(32*var(--u))}
+.gastro__fig{text-align:center}
+.plate{position:relative;width:min(calc(340*var(--u)),72%);aspect-ratio:1;margin:0 auto;border-radius:50%;background:conic-gradient(from 160deg,#22101a,#482119,#7c451f,#C9A227 34%,#482119 60%,#22101a 82%,#3a1a12);box-shadow:0 calc(28*var(--u)) calc(64*var(--u)) rgba(0,0,0,.5),inset 0 0 calc(44*var(--u)) rgba(0,0,0,.32)}
+.plate__ring{position:absolute;inset:7%;border:1px solid rgba(201,162,39,.55);border-radius:50%;box-shadow:0 0 calc(26*var(--u)) rgba(201,162,39,.22)}
+.plate__ring--2{inset:17%;border-color:rgba(255,255,255,.28)}
+.plate__l{position:absolute;inset:27%;display:grid;place-items:center;font:italic 400 calc(36*var(--u))/1 var(--font-display);color:rgba(255,255,255,.92);text-shadow:0 2px 20px rgba(0,0,0,.5)}
+.fig__cap{margin:calc(22*var(--u)) auto 0;max-width:calc(300*var(--u));font:500 calc(10.5*var(--u))/1.6 var(--font-ui);letter-spacing:.18em;text-transform:uppercase;color:var(--white-38)}
+/* spa */
+.spa{background:var(--paper);color:var(--ink)}
+.spa__inner{max-width:calc(1000*var(--u));margin:0 auto;text-align:center}
+.spa .sect__p{margin:0 auto}
+.spa__treat{list-style:none;margin:calc(42*var(--u)) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:calc(16*var(--u));text-align:left}
+.spa__treat li{padding:calc(26*var(--u)) calc(22*var(--u));border:1px solid rgba(22,17,15,.12);border-radius:calc(3*var(--u));background:rgba(22,17,15,.02);transition:border-color .3s ease,transform .34s var(--quint),box-shadow .3s ease}
+.spa__treat li:hover{border-color:rgba(201,162,39,.7);transform:translateY(calc(-3*var(--u)));box-shadow:0 calc(14*var(--u)) calc(30*var(--u)) rgba(22,17,15,.08)}
+.t__i{display:block;font:italic 400 calc(28*var(--u))/1 var(--font-display);color:var(--gold);margin-bottom:calc(13*var(--u))}
+.t__name{display:block;font:500 calc(12*var(--u))/1 var(--font-ui);letter-spacing:.14em;color:var(--ink);margin-bottom:calc(8*var(--u))}
+.t__d{display:block;font:400 calc(12.5*var(--u))/1.6 var(--font-ui);color:rgba(22,17,15,.6)}
+/* experiencias */
+.experiencias{background:var(--bg);color:#fff}
+.cards{list-style:none;margin:calc(44*var(--u)) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:calc(16*var(--u))}
+.card{position:relative;overflow:hidden;border-radius:calc(3*var(--u));background:#180c11;border:1px solid rgba(255,255,255,.08);transition:transform .4s var(--quint),border-color .3s ease}
+.card:hover{transform:translateY(calc(-4*var(--u)));border-color:rgba(201,162,39,.55)}
+.card__ph{position:relative;height:calc(150*var(--u));display:grid;place-items:center;overflow:hidden}
+.card__ph::before{content:'';position:absolute;inset:0;background-image:var(--ph-g,linear-gradient(135deg,#2a151b,#12060A))}
+.card__ph::after{content:'';position:absolute;inset:0;background:radial-gradient(70% 70% at 50% 50%,rgba(18,6,10,0),rgba(18,6,10,.5))}
+.ph__glyph{position:relative;width:calc(54*var(--u));height:calc(54*var(--u));display:grid;place-items:center;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:rgba(18,6,10,.4);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);color:var(--gold);font:italic 400 calc(24*var(--u))/1 var(--font-display);box-shadow:0 2px 16px rgba(0,0,0,.4)}
+.card__body{padding:calc(20*var(--u)) calc(20*var(--u)) calc(22*var(--u))}
+.card__h{margin:0 0 calc(9*var(--u));font:400 calc(20*var(--u))/1.22 var(--font-display);color:#fff}
+.card__p{margin:0 0 calc(14*var(--u));font:400 calc(12.5*var(--u))/1.62 var(--font-ui);color:var(--white-62)}
+.card__tag{font:500 calc(9*var(--u))/1 var(--font-ui);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+/* ubicación */
+.ubicacion{background:var(--paper);color:var(--ink)}
+.ubi__inner{display:grid;grid-template-columns:1fr 1fr;gap:calc(52*var(--u));align-items:center}
+.ubi__add{margin:calc(16*var(--u)) 0 0;font:400 calc(15.5*var(--u))/1.6 var(--font-ui);color:rgba(22,17,15,.72)}
+.ubi__add strong{color:var(--ink);font-weight:500}
+.ubi__list{list-style:none;margin:calc(26*var(--u)) 0 0;padding:0;display:grid;gap:calc(4*var(--u))}
+.ubi__list li{display:flex;justify-content:space-between;gap:calc(16*var(--u));padding:calc(11*var(--u)) 0;border-bottom:1px solid rgba(22,17,15,.10);font:400 calc(13.5*var(--u))/1 var(--font-ui)}
+.ubi__list .u__name{color:var(--ink)}
+.ubi__list .u__time{color:rgba(22,17,15,.5);letter-spacing:.04em;flex:none}
+.ubi__map{position:relative;aspect-ratio:1/1;max-width:calc(440*var(--u));margin:0 auto;border-radius:calc(4*var(--u));overflow:hidden;border:1px solid rgba(22,17,15,.12);background:#efe6d8;box-shadow:0 calc(18*var(--u)) calc(40*var(--u)) rgba(22,17,15,.10)}
+.ubi__map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ubi__pin{display:none}
+/* celebraciones */
+.celebraciones{position:relative;background:var(--bg);color:#fff;text-align:center;overflow:hidden}
+.celebraciones::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(80% 70% at 50% 0%,rgba(201,162,39,.12),rgba(18,6,10,0) 60%)}
+.celebraciones .sect__p{margin:0 auto}
+.celeb__list{list-style:none;margin:calc(32*var(--u)) 0 0;padding:0;display:flex;justify-content:center;gap:calc(14*var(--u));flex-wrap:wrap}
+.celeb__list li{padding:calc(12*var(--u)) calc(20*var(--u));border:1px solid rgba(255,255,255,.18);border-radius:calc(3*var(--u));font:500 calc(10.5*var(--u))/1 var(--font-ui);letter-spacing:.18em;text-transform:uppercase;color:var(--white-90)}
+.celebraciones .ghost{margin-top:calc(36*var(--u))}
+/* galería */
+.galeria{background:var(--bg);color:#fff}
+.galeria__track{list-style:none;margin:calc(38*var(--u)) 0 0;padding:0 0 calc(12*var(--u));display:grid;grid-auto-flow:column;grid-auto-columns:calc(300*var(--u));gap:calc(16*var(--u));overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:rgba(201,162,39,.55) rgba(255,255,255,.08)}
+.galeria__track::-webkit-scrollbar{height:6px}
+.galeria__track::-webkit-scrollbar-thumb{background:rgba(201,162,39,.55);border-radius:3px}
+.galeria__track::-webkit-scrollbar-track{background:rgba(255,255,255,.08)}
+.gal__item{position:relative;height:calc(210*var(--u));border-radius:calc(3*var(--u));overflow:hidden;scroll-snap-align:start;display:grid;place-items:end start}
+.gal__item::before{content:'';position:absolute;inset:0;background-image:var(--ph-g,linear-gradient(135deg,#2a151b,#12060A))}
+.gal__item::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(18,6,10,.68),rgba(18,6,10,0) 55%)}
+.gal__cap{position:relative;padding:calc(14*var(--u)) calc(16*var(--u));font:500 calc(9.5*var(--u))/1 var(--font-ui);letter-spacing:.22em;text-transform:uppercase;color:#fff}
+/* shared CTA on light bands */
+.l-cta{display:inline-grid;place-items:center;min-width:calc(176*var(--u));height:calc(46*var(--u));padding:0 calc(26*var(--u));background:var(--ink);color:var(--paper);border-radius:calc(3*var(--u));font:500 calc(11*var(--u))/1 var(--font-ui);letter-spacing:.16em;text-decoration:none;transition:background .28s ease,transform .34s var(--quint),box-shadow .3s ease}
+.l-cta:hover{background:#2b211e;transform:translateY(calc(-2*var(--u)));box-shadow:0 calc(10*var(--u)) calc(22*var(--u)) rgba(22,17,15,.18)}
+.ubi .l-cta,.spa .l-cta{margin-top:calc(30*var(--u))}
+.spa .l-cta,.celebraciones .l-cta{display:inline-grid}
+@media (max-width:860px){
+ .sect{padding:calc(72*var(--u)) var(--gx)}
+ .sect__h{font-size:calc(34*var(--u))}
+ .gastro__inner,.ubi__inner{grid-template-columns:1fr;gap:calc(36*var(--u))}
+ .gastro__fig{order:-1}
+ .spa__treat,.cards{grid-template-columns:1fr 1fr}
+ .cards{gap:calc(14*var(--u))}
+ .ubi__map{max-width:100%}
+}
+@media (max-width:560px){
+ .cards{grid-template-columns:1fr}
+ .spa__treat{grid-template-columns:1fr}
+ .plate{width:74%}
+}
 /* ---------- §4 contacto (closing) ---------- */
 .contacto{position:relative;background:var(--bg);padding:calc(140*var(--u)) var(--gx) calc(108*var(--u));text-align:center;overflow:hidden}
 .contacto::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 0%,rgba(201,162,39,.10),rgba(18,6,10,0) 62%)}
@@ -290,6 +392,142 @@ body.menu-open{overflow:hidden}
     <a class="ghost" href="#suites-todas" style="--i:0">DESCUBRIR LAS SUITES</a></div>
   <figure class="rooms__fig"><img class="rooms__img" src="2.webp" alt="" loading="lazy"></figure>
 </section>
+<section class="gastronomia sect sect--dark" id="gastronomia">
+  <div class="sect__inner gastro__inner">
+    <div class="gastro__copy rv">
+      <p class="eyebrow">GASTRONOMÍA</p>
+      <h2 class="sect__h">Cocina mexicana al plato,<br>con la tarde por delante.</h2>
+      <p class="sect__p">El chef cocina lo que dicta el mercado de la mañana: maíz nixtamalizado a diario, criollo de la casa y brasa de encino. Un menú de autor en siete tiempos que cambia con la estación, servido en el patio bajo la granada.</p>
+      <ul class="menu-hints" aria-label="Claves del menú">
+        <li>Criollo</li><li class="h-dot" aria-hidden="true">✦</li><li>Nixtamal</li><li class="h-dot" aria-hidden="true">✦</li><li>Brasa</li><li class="h-dot" aria-hidden="true">✦</li><li>Maíz azul</li>
+      </ul>
+      <div class="tasting">
+        <span class="tasting__k">Menú de autor · 7 tiempos</span>
+        <span class="tasting__v">Desde MXN 1,850 · Maridaje de vinos de Baja y mezcales de la sierra</span>
+      </div>
+      <a class="ghost book-link" href="#top">RESERVAR MESA</a>
+    </div>
+    <figure class="gastro__fig rv" aria-hidden="true">
+      <div class="plate">
+        <span class="plate__ring"></span>
+        <span class="plate__ring plate__ring--2"></span>
+        <span class="plate__l">CJ</span>
+      </div>
+      <figcaption class="fig__cap">La despensa del día<br>según el mercado.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="spa sect sect--light" id="spa">
+  <div class="spa__inner rv">
+    <p class="eyebrow eyebrow--ink">SPA &amp; BIENESTAR</p>
+    <h2 class="sect__h">El departamento de la calma.</h2>
+    <p class="sect__p">Humedad, hierba y silencio. Aquí el cuerpo se deshace de la semana con rituales heredados de abuelas y herbolarios, en una sala que huele a vapor y a té de hojas de la sierra.</p>
+    <ul class="spa__treat">
+      <li><span class="t__i">Temazcal</span><span class="t__name">RITUAL DEL TEMAZCAL</span><span class="t__d">Vapor de hierbas y canto de la abuela, para dejar el ruido fuera.</span></li>
+      <li><span class="t__i">Masaje de brasa</span><span class="t__name">MASAJE DE OBSIDIANA</span><span class="t__d">Piedras calientes sobre aceite de coco y cacao, una hora de somnolencia.</span></li>
+      <li><span class="t__i">Baño de hierbas</span><span class="t__name">BAÑO DEL HUERTO</span><span class="t__d">Inmersión en manzanilla, romero y salvia recogida en el huerto de la casa.</span></li>
+    </ul>
+    <a class="l-cta book-link" href="#top">RESERVAR UN RITUAL</a>
+  </div>
+</section>
+<section class="experiencias sect sect--dark" id="experiencias">
+  <div class="sect__inner">
+    <p class="eyebrow rv">LA CASA VIVA</p>
+    <h2 class="sect__h rv">Experiencias que se quedan<br>en la memoria, no en la tarjeta.</h2>
+    <ul class="cards">
+      <li class="card rv" style="--ph-g:linear-gradient(135deg,#1f3a2c,#12060A)">
+        <div class="card__ph"><span class="ph__glyph">M</span></div>
+        <div class="card__body"><h3 class="card__h">Caminata del mezcal</h3><p class="card__p">A pie hasta el palenque familiar del valle, con catas al lado del alambique bajo la luz del atardecer.</p><span class="card__tag">Medio día</span></div>
+      </li>
+      <li class="card rv" style="--ph-g:linear-gradient(135deg,#7c451f,#2a151b)">
+        <div class="card__ph"><span class="ph__glyph">M</span></div>
+        <div class="card__body"><h3 class="card__h">Chef de mercado</h3><p class="card__p">Salga con el chef a elegir ingredientes entre puestos de color y vuelva a cocinar su propia cena el patio.</p><span class="card__tag">Mañana entera</span></div>
+      </li>
+      <li class="card rv" style="--ph-g:linear-gradient(135deg,#26334d,#12060A)">
+        <div class="card__ph"><span class="ph__glyph">C</span></div>
+        <div class="card__body"><h3 class="card__h">Paseo colonial</h3><p class="card__p">Un recorrido a pie por la plaza, las parroquias y los talleres de arte sacro con un guía de la casa.</p><span class="card__tag">2 horas</span></div>
+      </li>
+      <li class="card rv" style="--ph-g:linear-gradient(135deg,#4a2318,#12060A)">
+        <div class="card__ph"><span class="ph__glyph">C</span></div>
+        <div class="card__body"><h3 class="card__h">Noche de cacao</h3><p class="card__p">Molienda ceremonial de cacao a la piedra, historia y catas de chocolate, al calor del fuego de la casa.</p><span class="card__tag">Caída de la tarde</span></div>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="ubicacion sect sect--light" id="ubicacion">
+  <div class="ubi__inner sect__inner">
+    <div class="ubi__copy rv">
+      <p class="eyebrow eyebrow--ink">UBICACIÓN</p>
+      <h2 class="sect__h">Dónde estamos.</h2>
+      <p class="ubi__add"><strong>Calle del Sordo 12</strong><br>Centro histórico · San Miguel de Allende, Guanajuato, MX</p>
+      <ul class="ubi__list">
+        <li><span class="u__name">Plaza colonial y parroquia</span><span class="u__time">2 min a pie</span></li>
+        <li><span class="u__name">Mercado de artesanías</span><span class="u__time">5 min a pie</span></li>
+        <li><span class="u__name">Mirador del cerro del Chorro</span><span class="u__time">15 min a pie</span></li>
+      </ul>
+      <a class="l-cta" href="#top">CÓMO LLEGAR</a>
+    </div>
+    <div class="ubi__map rv" role="img" aria-label="Mapa estilizado del centro de San Miguel de Allende con la ubicación de Casa Jaguar">
+      <svg viewBox="0 0 440 440" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+        <rect width="440" height="440" fill="#efe6d8"/>
+        <!-- streets -->
+        <g stroke="#cbb89a" stroke-width="6" fill="none">
+          <path d="M0 120 C80 110, 150 130, 220 118 S 380 104, 440 122"/>
+          <path d="M0 250 C90 240, 170 262, 260 248 S 400 234, 440 252"/>
+          <path d="M0 370 C70 362, 130 380, 210 366 S 390 356, 440 372"/>
+          <path d="M120 0 C112 90, 130 170, 118 240 S 104 380, 120 440"/>
+          <path d="M250 0 C240 96, 262 170, 248 250 S 234 388, 252 440"/>
+          <path d="M384 0 C376 92, 392 176, 380 252 S 368 390, 382 440"/>
+        </g>
+        <!-- plaza -->
+        <rect x="238" y="56" width="92" height="80" rx="8" fill="#e3d7bf" stroke="#c9a227" stroke-width="3"/>
+        <rect x="266" y="70" width="36" height="34" rx="4" fill="#c9a227" opacity="0.55"/>
+        <!-- landmarks -->
+        <g font-family="Inter, sans-serif" font-size="13" fill="#67604f">
+          <circle cx="118" cy="122" r="5" fill="#b08a3e"/><text x="128" y="127">Plaza</text>
+          <circle cx="120" cy="372" r="5" fill="#82806f"/><text x="130" y="377">Mercado</text>
+          <circle cx="384" cy="120" r="5" fill="#7a745f"/><text x="348" y="126">Cerro</text>
+        </g>
+        <!-- map pin: Casa Jaguar -->
+        <g>
+          <circle cx="250" cy="250" r="17" fill="#12060A"/>
+          <circle cx="250" cy="250" r="17" fill="none" stroke="#C9A227" stroke-width="2"/>
+          <path d="M250 242 l7 10 -7 10 -7 -10 z" fill="#C9A227" transform="translate(0 -2)"/>
+        </g>
+        <text x="250" y="292" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-size="16" fill="#16110F">Casa Jaguar</text>
+        <!-- compass -->
+        <g transform="translate(404,404)" font-family="Inter, sans-serif" font-size="10" fill="#8c857a">
+          <path d="M0 6 L-6 -6 L0 -14 L6 -6 Z" fill="#C9A227"/><text x="-6" y="18">N</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="celebraciones sect sect--dark" id="celebraciones">
+  <div class="sect__inner rv">
+    <p class="eyebrow">CELEBRACIONES &amp; EVENTOS</p>
+    <h2 class="sect__h">La casa también es escenario.</h2>
+    <p class="sect__p">Una boda ante la parroquia al fondo del patio, un retiro que se cierra en el temazcal, una cena privada bajo la granada. La casa entera se pone a su servicio, con mesa, flores y silencio a la medida.</p>
+    <ul class="celeb__list">
+      <li>Bodas íntimas</li><li>Retiros &amp; bienestar</li><li>Cenas privadas</li><li>Grupos hasta 40</li>
+    </ul>
+    <a class="ghost" href="#contacto">HABLAR CON LA CASA</a>
+  </div>
+</section>
+<section class="galeria sect sect--dark" id="galeria">
+  <div class="sect__inner">
+    <p class="eyebrow rv">GALERÍA</p>
+    <h2 class="sect__h rv">La casa en imágenes.</h2>
+    <ul class="galeria__track">
+      <li class="gal__item rv" style="--ph-g:linear-gradient(140deg,#3a1713,#12060A)"><span class="gal__cap">El patio de grana</span></li>
+      <li class="gal__item rv" style="--ph-g:linear-gradient(140deg,#4a2417,#22100a)"><span class="gal__cap">Brasa del comedor</span></li>
+      <li class="gal__item rv" style="--ph-g:linear-gradient(140deg,#1f3a2c,#12060A)"><span class="gal__cap">El huerto de hierbas</span></li>
+      <li class="gal__item rv" style="--ph-g:linear-gradient(140deg,#26334d,#100913)"><span class="gal__cap">La sala del temazcal</span></li>
+      <li class="gal__item rv" style="--ph-g:linear-gradient(140deg,#7c451f,#2a151b)"><span class="gal__cap">Desayuno al amanecer</span></li>
+      <li class="gal__item rv" style="--ph-g:linear-gradient(140deg,#12060A,#4a2318)"><span class="gal__cap">Noche de cacao</span></li>
+    </ul>
+  </div>
+</section>
 <section class="contacto" id="contacto">
   <div class="contacto__rule"></div>
   <p class="eyebrow">SU ESTANCIA</p>
@@ -322,8 +560,11 @@ body.menu-open{overflow:hidden}
       <p class="footer__h">Explorar</p>
       <ul class="footer__nav">
         <li><a href="#suites">Suites</a></li>
-        <li><a href="#restaurante">Restaurante</a></li>
-        <li><a href="#spa">Spa</a></li>
+        <li><a href="#gastronomia">Restaurante</a></li>
+        <li><a href="#spa">Bienestar</a></li>
+        <li><a href="#experiencias">Experiencias</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#celebraciones">Eventos</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
@@ -354,8 +595,8 @@ body.menu-open{overflow:hidden}
   </div>
 </footer>
 <nav class="menu-panel" id="menu" hidden aria-label="Menú principal">
-  <a href="#suites">Suites</a><a href="#restaurante">Restaurante</a><a href="#spa">Spa</a>
-  <a href="#experiencias">Experiencias</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
+  <a href="#suites">Suites</a><a href="#gastronomia">Restaurante</a><a href="#spa">Bienestar</a>
+  <a href="#experiencias">Experiencias</a><a href="#ubicacion">Ubicación</a><a href="#celebraciones">Eventos</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
   <button class="menu-lang" type="button" aria-label="Cambiar idioma">IDIOMA / <span class="menu-lang__v">ES</span></button>
 </nav>
 <script>
@@ -959,6 +1200,37 @@ if (reduce) {
     var v = (inEl.value || '').trim();
     if (!v || v.indexOf('@') < 0) { inEl.focus(); return; }
     news.classList.add('is-ok');
+  });
+})();
+</script>
+<script>
+(function(){
+  /* scroll-reveal for the new hospitality sections */
+  var els = document.querySelectorAll('.rv');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function(e){ e.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(ents){
+      ents.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {rootMargin: '0px 0px -8% 0px', threshold: .12});
+    els.forEach(function(e){ io.observe(e); });
+  }
+  /* wire 'reservar mesa' / 'reservar un ritual' intents to the top booking bar */
+  var calIn = document.querySelector('.bar .field[data-pop="cal"][data-anchor="in"]');
+  document.querySelectorAll('.book-link').forEach(function(a){
+    a.addEventListener('click', function(){
+      setTimeout(function(){
+        var f = calIn;
+        if (f) {
+          f.focus();
+          f.dispatchEvent(new MouseEvent('mouseover', {bubbles:true}));
+          try { f.click(); } catch(e){}
+        }
+      }, 600);
+    });
   });
 })();
 </script>
