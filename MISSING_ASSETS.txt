@@ -1,0 +1,11 @@
+CASA JAGUAR — MISSING ASSETS
+================================
+
+Status: NONE REQUIRED.
+The footer + closing "contacto" section added to index.html use only CSS background
+gradients and inline SVG icons (social, chevron). No new image files are referenced.
+
+If a photographic backdrop is later wanted behind the closing "contacto" section or
+the footer, add a self-hosted image such as:
+
+  - contacto-bg.webp   (dark patio / courtyard at dusk, requested for footer §4 backdrop)
