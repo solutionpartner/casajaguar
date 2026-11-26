@@ -114,6 +114,7 @@ img,video{display:block;max-width:100%}
 .rooms__p{transition-delay:180ms} .rooms__copy .ghost{transition-delay:260ms} .rooms__copy.in .rooms__p,.rooms__copy.in .ghost{opacity:1;transform:none}
 /* menu */
 .menu-panel{position:fixed;inset:0;z-index:9;background:rgba(10,4,6,.94);backdrop-filter:blur(calc(28*var(--u)));-webkit-backdrop-filter:blur(calc(28*var(--u)));display:flex;flex-direction:column;justify-content:center;padding-left:var(--gx);gap:calc(10*var(--u));opacity:0;transition:opacity .34s ease}
+.menu-panel[hidden]{display:none}
 .menu-panel.is-open{opacity:1}
 .menu-panel a{width:max-content;text-decoration:none;color:var(--white-62);font:italic 400 calc(38*var(--u))/1.24 var(--font-display);transition:color .26s ease,transform .38s var(--quint)}
 .menu-panel a:hover{color:#fff;transform:translateX(calc(8*var(--u)))}
